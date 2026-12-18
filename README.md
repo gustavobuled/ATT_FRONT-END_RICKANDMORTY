@@ -4,10 +4,8 @@ Aplicação frontend para explorar personagens e episódios da série **Rick and
 
 ## Identificação do aluno
 
-- **Nome completo:** [PREENCHA SEU NOME COMPLETO]
-- **Matrícula:** [PREENCHA SUA MATRÍCULA]
-
-> Antes de entregar a atividade, substitua os dois campos acima pelos seus dados acadêmicos.
+- **Nome completo:** [GUSTAVO BULED MARTINS]
+- **Matrícula:** [1797483]
 
 ## Funcionalidades
 
