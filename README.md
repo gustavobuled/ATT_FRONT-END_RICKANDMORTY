@@ -5,7 +5,7 @@ Aplicação frontend para explorar personagens e episódios da série **Rick and
 ## Identificação do aluno
 
 - **Nome completo:** [GUSTAVO BULED MARTINS]
-- **Matrícula:** [1797483]
+- **Matrícula:** [01797483]
 
 ## Funcionalidades
 
